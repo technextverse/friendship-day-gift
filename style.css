@@ -1,0 +1,167 @@
+/* ================================== */
+/*          NEW VIBRANT THEME         */
+/* ================================== */
+
+/* Basic Setup */
+body {
+    font-family: 'Poppins', sans-serif;
+    /* --- YOUR NEW GRADIENT! --- */
+    background: linear-gradient(135deg, #ff9a9e 0%, #ffc371 100%);
+    color: #444; /* Slightly softer text color */
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* === ENHANCED: Animated Background === */
+.background-animation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.circle {
+    position: absolute;
+    bottom: -200px;
+    /* --- NEW: Warmer, glowing circles --- */
+    background: rgba(255, 239, 186, 0.2); /* Soft yellow tint */
+    border-radius: 50%;
+    animation: floatUp 25s infinite linear;
+    box-shadow: 0 0 30px 10px rgba(255, 255, 255, 0.1); /* Soft glow */
+}
+
+/* --- FASTER ANIMATIONS --- */
+.circle.c1 { width: 80px; height: 80px; left: 15%; animation-duration: 15s; }
+.circle.c2 { width: 120px; height: 120px; left: 35%; animation-delay: 1s; animation-duration: 20s; }
+.circle.c3 { width: 50px; height: 50px; left: 70%; animation-delay: 3s; animation-duration: 12s; }
+.circle.c4 { width: 90px; height: 90px; left: 85%; animation-delay: 0s; animation-duration: 18s; }
+.circle.c5 { width: 40px; height: 40px; left: 50%; animation-delay: 5s; animation-duration: 10s; }
+.circle.c6 { width: 150px; height: 150px; left: 5%; animation-delay: 4s; animation-duration: 25s; }
+.circle.c7 { width: 60px; height: 60px; left: 60%; animation-delay: 7s; animation-duration: 17s; }
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-120vh);
+        opacity: 0;
+    }
+}
+
+/* === UPDATED: Centered Unlock Screen === */
+#unlock-screen {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 100;
+    display: flex; justify-content: center; align-items: center;
+    padding: 20px; box-sizing: border-box; background: transparent;
+    transition: opacity 0.5s ease-out;
+}
+
+.unlock-card {
+    text-align: center;
+    /* --- NEW: Glassmorphism Effect --- */
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(15px); /* For Safari */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 40px;
+    border-radius: 25px; /* Slightly more rounded */
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+    max-width: 400px;
+    width: 90%;
+}
+
+.unlock-card h1 {
+    font-family: 'Pacifico', cursive;
+    /* --- NEW: Updated color to match theme --- */
+    color: #f857a6;
+    font-size: 2.5em;
+    line-height: 1.2;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Subtle text shadow */
+}
+
+/* --- NEW: Beautiful Gradient Button --- */
+#unlock-button {
+    background: linear-gradient(45deg, #f857a6, #ff5858);
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 20px;
+    box-shadow: 0 5px 15px rgba(248, 87, 166, 0.4);
+    transition: all 0.3s ease;
+}
+
+#unlock-button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(248, 87, 166, 0.5);
+}
+
+/* Helper class to hide content */
+.hidden { display: none; }
+
+/* === UPDATED: Main Content Container === */
+#main-content {
+    position: relative; z-index: 1; display: flex; flex-direction: column;
+    gap: 30px; max-width: 800px; margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* --- ENHANCED: Glassmorphism Cards --- */
+.card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px); /* For Safari */
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+    text-align: center;
+    opacity: 0;
+    /* --- FASTER, Bouncier Animation --- */
+    animation: popIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+/* --- FASTER Animation Delays --- */
+.greeting { animation-delay: 0.2s; }
+.gallery { animation-delay: 0.4s; }
+.reasons { animation-delay: 0.6s; }
+.final-message { animation-delay: 0.8s; }
+
+/* Custom font for headings */
+h1, h2 { font-family: 'Pacifico', cursive; color: #ff6384; margin-top: 0; }
+h1 { font-size: 3em; }
+h2 { font-size: 2.2em; }
+
+/* Photo Gallery Styling */
+.photo-container { display: flex; justify-content: center; flex-wrap: wrap; gap: 15px; }
+.photo-container img { width: 200px; height: 200px; object-fit: cover; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: all 0.3s ease; border: 3px solid white; }
+.photo-container img:hover { transform: scale(1.1) rotate(3deg); box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+
+/* Reasons List Styling */
+.reasons ul { list-style-type: '💖 '; text-align: left; display: inline-block; font-size: 1.1em; line-height: 1.8; color: #555; }
+
+/* Signature Styling */
+.signature { font-family: 'Pacifico', cursive; font-size: 1.5em; color: #f857a6; margin-top: 30px; }
+
+/* --- NEW: Pop-in Animation for Cards --- */
+@keyframes popIn {
+    from { opacity: 0; transform: translateY(30px) scale(0.95); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* === Mobile Responsive Styles === */
+@media (max-width: 768px) {
+    #main-content { padding: 20px 10px; gap: 20px; }
+    .card { padding: 20px; }
+    h1 { font-size: 2.4em; }
+    h2 { font-size: 1.9em; }
+    .unlock-card h1 { font-size: 2.1em; }
+    p, li { font-size: 1em; }
+    .photo-container { flex-direction: column; align-items: center; }
+    .photo-container img { width: 90%; height: auto; max-width: 350px; }
+    .photo-container img:hover { transform: scale(1.05); }
+    .reasons ul { display: block; padding-left: 30px; }
+}

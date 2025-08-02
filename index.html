@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Surprise for You!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NEW: Animated background container -->
+    <div class="background-animation">
+        <div class="circle c1"></div>
+        <div class="circle c2"></div>
+        <div class="circle c3"></div>
+        <div class="circle c4"></div>
+        <div class="circle c5"></div>
+        <div class="circle c6"></div>
+        <div class="circle c7"></div>
+    </div>
+
+    <!-- This is the initial screen your friend will see -->
+    <div id="unlock-screen">
+        <div class="unlock-card">
+            <h1>🌟 A Special Message Just For You 🥳</h1>
+            <p>Are you ready? </p>
+            <button id="unlock-button">Click to Reveal 👉</button>
+        </div>
+    </div>
+
+    <!-- The main content container -->
+    <div id="main-content">
+        
+        <!-- === SECTION 1: The Main Greeting (HIDDEN INITIALLY) === -->
+        <section class="card greeting hidden">
+            <!-- PERSONALIZATION: Change [Friend's Name] -->
+            <h1>💖 Happy Friendship Day,🌟<br>Anindita!</h1>
+            <p>This is a little surprise to celebrate you.</p>
+        </section>
+
+        <!-- === SECTION 2: Photo Gallery (HIDDEN INITIALLY) === -->
+        <section class="card gallery hidden">
+            <h2>A Walk Down Memory Lane...</h2>
+            <div class="photo-container">
+                <!-- PERSONALIZATION: Change the photo file names -->
+                <!-- <img src="images/photo1.jpg" alt="A cherished memory">
+                <img src="images/photo2.jpg" alt="Another great moment">
+                <img src="images/photo3.jpg" alt="The best of times"> -->
+                <!-- Add more <img> tags if you have more photos! -->
+                <p>🌟 Kono photo to pelam na ....🌟 </p>
+                <p>But don't worry 👌</p>
+                <p> 𓂃˖˳·˖ ִֶָ ⋆🌷͙⋆ ִֶָ˖·˳˖𓂃 ִֶָ</p>
+                
+            </div>
+        </section>
+
+        <!-- === SECTION 3: Reasons Why (HIDDEN INITIALLY) === -->
+        <section class="card reasons hidden">
+            <h2>A Few Reasons You're an Amazing Friend:</h2>
+            <ul>
+                <!-- PERSONALIZATION: Change these reasons -->
+                <li>You have the most contagious laugh. (❁´◡`❁)</li>
+                <li>Ar kichu khuje pelam na. 😃</li>
+                <li>Pore vebe bolbo ...</li>
+                
+                <!-- <li>Our inside jokes are the absolute best.</li> -->
+                <!-- <li>You're always there for me, no matter what.</li> -->
+                <!-- Add more <li> tags for more reasons! -->
+            </ul>
+        </section>
+
+        <!-- === SECTION 4: Final Message (HIDDEN INITIALLY) === -->
+        <section class="card final-message hidden">
+            <h2>To Many More Adventures...</h2>
+            <p>Our friendship means the world to me. Thank you for being you, for all the laughter. Here's to many more!</p>
+            <p class="signature"> <br>
+            <!-- PERSONALIZATION: Change [Your Name] -->
+            Tamal</p>
+            <p class="closing">P.S. I hope you enjoyed this little surprise!
+            </p>
+        </section>
+
+    </div>
+
+    <!-- This is for the confetti effect! -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
